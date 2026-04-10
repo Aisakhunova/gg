@@ -9,7 +9,7 @@ export const tours = [
   {
     id: 1, slug: 'combo-5-locations',
     type: 'day', country: 'KZ', countryFlag: '🇰🇿',
-    days: 1, nights: 0, price: 11000, currency: '₸', maxPersons: 40,
+    days: 1, nights: 0, price: 13000, currency: '₸', maxPersons: 40,
     emoji: '🏜️', tagColor: 'orange', featured: true,
     departure: { ru:'Алматы', en:'Almaty', kz:'Алматы' },
     tag:    { ru:'Хит продаж', en:'Bestseller', kz:'Хит' },
@@ -150,7 +150,7 @@ export const tours = [
   {
     id: 4, slug: 'extra-3-locations',
     type: 'day', country: 'KZ', countryFlag: '🇰🇿',
-    days: 1, nights: 0, price: 12000, currency: '₸', maxPersons: 40,
+    days: 1, nights: 0, price: 13000, currency: '₸', maxPersons: 40,
     emoji: '⛰️', tagColor: 'green', featured: true,
     priceKids:{ru:'Дети до 13 лет — скидка 500 ₸',en:'Kids under 13 — 500 ₸ discount',kz:'13 жасқа дейін — 500 ₸ жеңілдік'},
     departure:{ru:'Алматы',en:'Almaty',kz:'Алматы'},
@@ -292,7 +292,7 @@ export const tours = [
   {
     id: 7, slug: 'wow-2days-6locations',
     type: 'multi', country: 'KZ', countryFlag: '🇰🇿',
-    days: 3, nights: 2, price: 25000, currency: '₸', maxPersons: 30,
+    days: 3, nights: 2, price: 27000, currency: '₸', maxPersons: 30,
     emoji: '😍', tagColor: 'green', featured: true,
     departure:{ru:'Алматы',en:'Almaty',kz:'Алматы'},
     tag:{ru:'Всё включено',en:'All Inclusive',kz:'Бәрі кіреді'},
