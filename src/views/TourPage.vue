@@ -137,7 +137,7 @@
                 <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
                   <div v-for="group in lvArr(tour.dates)" :key="group.month">
                     <p class="font-bold text-sm mb-1" style="font-family:var(--font-ui);color:var(--color-green-dark)">{{ group.month }}</p>
-                    <p style="font-size:0.82rem;color:var(--color-green);line-height:1.55">{{ group.dates }}</p>
+                    <p style="font-size:0.82rem;color:var(--color-green);line-height:1.55;overflow-wrap:anywhere">{{ group.dates }}</p>
                   </div>
                 </div>
               </div>
